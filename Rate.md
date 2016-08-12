@@ -1,0 +1,1 @@
+Rate is metric that shows the value of item, human or project in system.
