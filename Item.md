@@ -1,1 +1,1 @@
-Item - product, created by human. It has [rate](Rate), name, type
+Item - product, created by human. It has [rate](rate), name, type
