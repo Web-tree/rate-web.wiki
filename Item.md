@@ -1,1 +1,1 @@
-Item - product, created by human. It has [rate](https://github.com/Web-tree/rate-web/wiki/Rate), name, type
+Item - product, created by human. It has [rate](Rate), name, type
