@@ -7,6 +7,6 @@ Methods:
         * params
             * Long userId
     * responce
-        * (User)[model-user]
+        * [User](model-user)
 
 
