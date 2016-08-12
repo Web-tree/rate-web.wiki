@@ -2,7 +2,7 @@ Url: **/rest/user**
 
 Methods:
 * /info
-* * request
+    * request
 * * * get
 * * * params
 **** Long userId
