@@ -1,3 +1,3 @@
 User - known person in the system.
 
-[Rest](user/rest)
+[Rest](rest-user)
