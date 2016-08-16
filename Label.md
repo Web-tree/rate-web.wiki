@@ -1,3 +1,3 @@
-Label is a type of item. For example, music, article, image, etc.
+Label is a type of [Item](item). For example, music, article, image, etc.
 
 Class: Label
