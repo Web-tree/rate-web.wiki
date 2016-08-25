@@ -8,4 +8,4 @@ Most important part for us - security keys. They need to authorise project reque
 Available functionality for projects: 
 * Get user by system and id
 * Get items by user
-* Send request to connect user from [the system](The system) to [project identity](Project identity)
+* Send request to connect user from [the system](system) to [project identity](project-identity)
